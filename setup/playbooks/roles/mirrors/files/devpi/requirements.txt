@@ -1,4 +1,4 @@
-devpi-server==5.5.1
+devpi-server==6.20.2
 devpi-client
 devpi-web
 ruamel_yaml
